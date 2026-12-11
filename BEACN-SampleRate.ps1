@@ -206,7 +206,8 @@ function Install-AutoApply([int]$NewRate) {
 
     $user = [Security.Principal.WindowsIdentity]::GetCurrent().Name
     $ps = Join-Path $env:SystemRoot 'System32\WindowsPowerShell\v1.0\powershell.exe'
-    $taskArgs = "-NoProfile -NonInteractive -ExecutionPolicy Bypass -WindowStyle Hidden -File `"$target`" -Rate $NewRate -Background"
+    $taskArgs = "--headless `"$ps`" -NoProfile -NonInteractive -ExecutionPolicy Bypass -WindowStyle Hidden -File `"$target`" -Rate $NewRate -Background"
+    $ps = Join-Path $env:SystemRoot 'System32\conhost.exe'
     $esc = { param($s) [Security.SecurityElement]::Escape($s) }
     $resumeQuery = "<QueryList><Query Id=`"0`" Path=`"System`"><Select Path=`"System`">*[System[Provider[@Name='Microsoft-Windows-Power-Troubleshooter'] and EventID=1]]</Select></Query></QueryList>"
 
