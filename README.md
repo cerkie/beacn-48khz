@@ -1,8 +1,8 @@
 # BEACN 48 kHz: set your BEACN Mic / BEACN Studio to 48000 Hz on Windows
 
-Stuck at **96 kHz (96000 Hz)** with your **BEACN Studio** or **BEACN Mic** on Windows? Windows Sound settings only show 96000 Hz, the BEACN app has no sample rate option, and Discord screen share audio, OBS, or games misbehave because of it?
+Switch your **BEACN Studio** or **BEACN Mic** from **96 kHz** to **48 kHz (48000 Hz)** on Windows, fixing sample rate mismatch issues in Discord screen share, OBS and other apps.
 
-The hardware already supports 48 kHz. It's just not exposed anywhere. This tool switches it to **48000 Hz** (or back to 96000 Hz) through BEACN's own installed driver, either once or automatically at every Windows sign-in. No driver replacement, no firmware flashing, no admin rights.
+Windows Sound settings only show 96000 Hz and the BEACN app has no sample rate option, but the hardware already supports 48 kHz. This tool switches it to **48000 Hz** (or back to 96000 Hz) through BEACN's own installed driver, either once or automatically at every Windows sign-in. No driver replacement, no firmware flashing, no admin rights.
 
 ```
   Device:        BEACN Studio
